@@ -6,26 +6,18 @@
     <title>Trace — See what your experience proves for your next product role.</title>
     <meta
       name="description"
-      content="Trace is an AI career-pathway tool for product management in India. Upload your resume and see what your experience proves for your next PM role, what’s missing, and a concrete plan to close the gap."
+      content="Trace is a career-planning tool for product managers in India. Enter your background and get an honest reading of where you stand, what people with similar anonymised paths actually did, and a plan for your next move."
     />
     <link rel="canonical" href="https://prasshaa.github.io/trace-site/" />
-    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAFAF9" />
+    <meta name="color-scheme" content="light" />
     <meta property="og:site_name" content="Trace" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://prasshaa.github.io/trace-site/" />
     <meta property="og:title" content="Trace — See what your experience proves for your next product role." />
     <meta
       property="og:description"
-      content="An AI career-pathway tool for product management in India. Upload your resume and see what your experience proves for your next PM role, what’s missing, and a concrete plan to close the gap."
-    />
-    <meta property="og:image" content="https://prasshaa.github.io/trace-site/og.svg" />
-    <meta property="og:image:type" content="image/svg+xml" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Trace. See what your experience proves for your next product role. An AI career-pathway tool for product management in India."
+      content="An honest reading of where you stand, what similar anonymised PM paths in India actually did, and a plan for your next move."
     />
     <meta property="og:image" content="https://prasshaa.github.io/trace-site/og.png" />
     <meta property="og:image:type" content="image/png" />
@@ -33,92 +25,191 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Trace. See what your experience proves for your next product role. An AI career-pathway tool for product management in India."
+      content="Trace. See what your experience proves for your next product role. A career-planning tool for product managers in India."
+    />
+    <meta property="og:image" content="https://prasshaa.github.io/trace-site/og.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Trace. See what your experience proves for your next product role. A career-planning tool for product managers in India."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Trace — See what your experience proves for your next product role." />
     <meta
       name="twitter:description"
-      content="An AI career-pathway tool for product management in India. Upload your resume and see what your experience proves for your next PM role, what’s missing, and a concrete plan to close the gap."
+      content="An honest reading of where you stand, what similar anonymised PM paths in India actually did, and a plan for your next move."
     />
     <meta name="twitter:image" content="https://prasshaa.github.io/trace-site/og.png" />
     <meta
       name="twitter:image:alt"
-      content="Trace. See what your experience proves for your next product role. An AI career-pathway tool for product management in India."
+      content="Trace. See what your experience proves for your next product role. A career-planning tool for product managers in India."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/inter-latin-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/inter-latin-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/instrument-serif-latin-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="wordmark" href="#top">Trace</a>
-        <nav class="nav" aria-label="On this page">
+        <a class="wordmark" href="#top">
+          <svg class="mark" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="8" fill="#4F46E5" />
+            <path d="M9 10.5h14M16 10.5V20" fill="none" stroke="#FAFAF9" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="22" cy="22" r="2.15" fill="#FAFAF9" />
+          </svg>
+          <span>Trace</span>
+        </a>
+        <nav class="nav-links" id="site-nav" aria-label="On this page">
           <a href="#who">Who it’s for</a>
           <a href="#how">How it works</a>
           <a href="#privacy">Privacy</a>
           <a class="nav-contact" data-contact hidden>Contact</a>
         </nav>
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary header-cta" data-demo data-label="Try the demo" disabled>
+            Demo opening soon
+          </button>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+            <span class="sr-only">Open menu</span>
+            <span class="burger" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </header>
 
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="wrap">
-          <p class="kicker">
-            <span>Early prototype</span>
-            <span class="dot" aria-hidden="true">·</span>
-            <span>Product management in India</span>
-          </p>
-          <h1 id="hero-title">See what your experience <span class="cited">proves</span> for your next product role.</h1>
-          <div class="hero-bottom">
-            <div class="hero-copy">
-              <p class="lede">
-                Trace is an AI career-pathway tool for product management in India. You upload your resume, and Trace shows what your experience proves for your next PM role, what’s missing, and a concrete plan to close the gap.
-              </p>
-              <div class="actions">
-                <button type="button" class="btn btn-primary" data-demo disabled>Demo opening soon</button>
-                <a class="btn btn-ghost" data-contact hidden>Contact</a>
-              </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">
+              <span>Early prototype</span>
+              <span class="kicker-dot" aria-hidden="true"></span>
+              <span>Product management in India</span>
+            </p>
+            <h1 id="hero-title">See what your experience <em>proves</em> for your next product role.</h1>
+            <p class="lede">
+              Enter your PM background and get an honest reading of where you stand, what’s missing, and a plan for your next move. Trace matches you, with pgvector, against about 440 real, anonymised Indian PM careers — and shows what people on paths like yours actually did.
+            </p>
+            <div class="actions">
+              <button type="button" class="btn btn-primary" data-demo data-label="Try the live demo" disabled>
+                Demo opening soon
+              </button>
+              <a class="btn btn-secondary" href="https://github.com/prasshaa/trace" target="_blank" rel="noopener noreferrer">
+                View the code<span class="sr-only"> (opens in a new tab)</span>
+              </a>
             </div>
-            <section class="reading" aria-labelledby="shows-title">
-              <h2 id="shows-title">What Trace shows</h2>
-              <ol class="trace">
-                <li>
-                  <h3>What your experience proves for your next PM role</h3>
-                </li>
-                <li>
-                  <h3>What’s missing</h3>
-                </li>
-                <li>
-                  <h3>A concrete plan to close the gap</h3>
-                </li>
-              </ol>
-              <p class="grows">It also keeps that case growing as your career does.</p>
-            </section>
+            <p class="trust">Used anonymously. Never shown to others. Groups under five are never shown.</p>
+          </div>
+
+          <figure class="stage">
+            <div class="stage-bg" aria-hidden="true"></div>
+            <div class="reading-card">
+              <div class="rc-top">
+                <span class="rc-brand">
+                  <svg class="mark" width="16" height="16" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                    <rect width="32" height="32" rx="8" fill="#4F46E5" />
+                    <path d="M9 10.5h14M16 10.5V20" fill="none" stroke="#FAFAF9" stroke-width="2.2" stroke-linecap="round" />
+                    <circle cx="22" cy="22" r="2.15" fill="#FAFAF9" />
+                  </svg>
+                  Trace
+                </span>
+                <span class="rc-chip">Example reading</span>
+              </div>
+              <div class="rc-body">
+                <p class="rc-kicker">Where you stand</p>
+                <p class="rc-title">Target · Product Manager</p>
+                <div class="pattern">
+                  <div class="pattern-meta">
+                    <span>Closest paths</span>
+                    <p class="count"><span>17</span> <span class="of">/ 40</span></p>
+                  </div>
+                  <div class="bar" aria-hidden="true"><span></span></div>
+                  <p class="pattern-label">Peer pattern</p>
+                  <p class="pattern-line">17 of the 40 closest PMs moved into product from inside their employer.</p>
+                </div>
+                <ul class="rc-rows">
+                  <li>
+                    <span class="tag">Proves</span>
+                    <span>What your experience already supports, cited from your resume</span>
+                  </li>
+                  <li>
+                    <span class="tag">Open</span>
+                    <span>What’s missing, named plainly</span>
+                  </li>
+                  <li>
+                    <span class="tag">Next</span>
+                    <span>A concrete plan to close the gap</span>
+                  </li>
+                </ul>
+              </div>
+              <p class="rc-foot">Anonymised paths · groups under 5 never shown</p>
+            </div>
+            <figcaption>
+              Illustrated example. A line like this is what Trace shows from the closest anonymised paths — not a prediction, and not someone else’s profile.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="reading" aria-labelledby="shows-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <p class="section-label">The reading</p>
+            <h2 id="shows-title">What Trace shows</h2>
+            <p class="section-intro">
+              Three parts, each tied to your own experience. The case keeps growing as your career does.
+            </p>
+          </div>
+          <div class="panel" data-reveal>
+            <ol class="outcomes">
+              <li>
+                <h3>What your experience proves for your next PM role</h3>
+                <p>The parts of your background the role already asks for.</p>
+              </li>
+              <li>
+                <h3>What’s missing</h3>
+                <p>The gap, named plainly rather than smoothed over.</p>
+              </li>
+              <li>
+                <h3>A concrete plan to close the gap</h3>
+                <p>What to do next, in an order you can follow.</p>
+              </li>
+            </ol>
           </div>
         </div>
       </section>
 
       <section class="section" id="who" aria-labelledby="who-title">
         <div class="wrap">
-          <h2 id="who-title">Who it’s for</h2>
-          <ol class="audience">
+          <div class="section-head" data-reveal>
+            <p class="section-label">Who it’s for</p>
+            <h2 id="who-title">Three moves Trace is built to read.</h2>
+            <p class="section-intro">People moving into product, and product managers moving up one step.</p>
+          </div>
+          <ol class="audience" data-reveal>
             <li>
-              <span class="num" aria-hidden="true">01</span>
-              <p>People moving into product (Associate PM or PM) from engineering, consulting, analytics, and so on.</p>
+              <h3>Into product</h3>
+              <p>People moving into Associate PM or PM from engineering, consulting, analytics, and similar work.</p>
             </li>
             <li>
-              <span class="num" aria-hidden="true">02</span>
-              <p>Associate PMs moving to PM.</p>
+              <h3>Associate PM to PM</h3>
+              <p>Associate product managers taking the step up to PM.</p>
             </li>
             <li>
-              <span class="num" aria-hidden="true">03</span>
-              <p>PMs moving to Senior PM.</p>
+              <h3>PM to Senior PM</h3>
+              <p>Product managers moving to Senior PM.</p>
             </li>
           </ol>
           <p class="limited">Other moves are marked as limited support.</p>
@@ -127,80 +218,148 @@
 
       <section class="section" id="how" aria-labelledby="how-title">
         <div class="wrap">
-          <h2 id="how-title">How it works</h2>
-          <ol class="steps">
+          <div class="section-head" data-reveal>
+            <p class="section-label">How it works</p>
+            <h2 id="how-title">From your resume to a plan.</h2>
+            <p class="section-intro">Four steps. You confirm your experience before the reading relies on it.</p>
+          </div>
+          <ol class="steps" data-reveal>
             <li>
-              <span class="num" aria-hidden="true">01</span>
-              <h3>Upload your resume</h3>
+              <span class="step-index" aria-hidden="true">1</span>
+              <div>
+                <h3>Upload your resume</h3>
+                <p>Your background, as you’ve already written it.</p>
+              </div>
             </li>
             <li>
-              <span class="num" aria-hidden="true">02</span>
-              <h3>Confirm your experience</h3>
+              <span class="step-index" aria-hidden="true">2</span>
+              <div>
+                <h3>Confirm your experience</h3>
+                <p>You review what Trace found before it becomes the basis of the reading.</p>
+              </div>
             </li>
             <li>
-              <span class="num" aria-hidden="true">03</span>
-              <h3>Pick your target role</h3>
+              <span class="step-index" aria-hidden="true">3</span>
+              <div>
+                <h3>Pick your target role</h3>
+                <p>Into product, from Associate PM to PM, or from PM to Senior PM.</p>
+              </div>
             </li>
             <li>
-              <span class="num" aria-hidden="true">04</span>
-              <h3>Get an evidence-cited readiness reading and a plan</h3>
+              <span class="step-index" aria-hidden="true">4</span>
+              <div>
+                <h3>Get a reading and a plan</h3>
+                <p>What your experience proves, what’s missing, and how to close the gap. Every claim cites a line from your resume.</p>
+              </div>
             </li>
           </ol>
         </div>
       </section>
 
-      <section class="section" id="under-the-hood" aria-labelledby="hood-title">
-        <div class="wrap">
-          <h2 id="hood-title">Under the hood</h2>
-          <ol class="mechanisms">
-            <li>
-              <h3>Semantic retrieval</h3>
-              <p>pgvector embeddings pick the relevant experience.</p>
-            </li>
-            <li>
-              <h3>Coaching-style reading</h3>
-              <p>An LLM writes it.</p>
-            </li>
-            <li>
-              <h3>Guardrails</h3>
-              <p>Every claim cites a line from your resume, never invents numbers, and respects negations like “did not own.”</p>
-            </li>
-          </ol>
-          <figure class="principle">
+      <section class="band" id="under-the-hood" aria-labelledby="hood-title">
+        <div class="wrap hood">
+          <div data-reveal>
+            <p class="section-label">Under the hood</p>
+            <h2 id="hood-title">How a reading is made</h2>
+            <ol class="mechanisms">
+              <li>
+                <h3>Semantic matching</h3>
+                <p>
+                  pgvector compares your path with about 440 real, anonymised Indian PM careers and shows what the closest people actually did.
+                  <span class="example">For example: “17 of the 40 closest PMs moved into product from inside their employer.”</span>
+                </p>
+              </li>
+              <li>
+                <h3>Coaching-style reading</h3>
+                <p>A language model writes the reading from that evidence.</p>
+              </li>
+              <li>
+                <h3>Guardrails</h3>
+                <p>Every claim cites a line from your resume, never invents numbers, and respects negations such as “did not own.”</p>
+              </li>
+            </ol>
+          </div>
+          <figure class="principle" data-reveal>
             <figcaption>Principle</figcaption>
-            <p>AI reads your story; it never makes things up.</p>
+            <blockquote>
+              <p>AI reads your story. It never makes things up.</p>
+            </blockquote>
           </figure>
         </div>
       </section>
 
       <section class="section" id="privacy" aria-labelledby="privacy-title">
-        <div class="wrap">
-          <h2 id="privacy-title">Privacy</h2>
-          <ul class="privacy-list">
-            <li>Your resume is used only for your own assessment.</li>
-            <li>Sharing is off by default.</li>
-            <li>You can export or delete your data.</li>
-            <li>Secondary use needs separate opt-in.</li>
-          </ul>
+        <div class="wrap privacy-layout">
+          <div class="section-head" data-reveal>
+            <p class="section-label">Privacy</p>
+            <h2 id="privacy-title">Your story stays yours.</h2>
+              <p class="section-intro">
+              Your resume is for your assessment alone. The careers behind a pattern are real, anonymised, and never shown to anyone else.
+            </p>
+          </div>
+          <div class="privacy-card" data-reveal>
+            <div class="privacy-block">
+              <h3>Your assessment</h3>
+              <ul>
+                <li>Your resume is used only for your own assessment.</li>
+                <li>Sharing is off by default.</li>
+                <li>You can export or delete your data.</li>
+                <li>Secondary use needs separate opt-in.</li>
+              </ul>
+            </div>
+            <div class="privacy-block">
+              <h3>The paths behind the reading</h3>
+              <ul>
+                <li>Data is used anonymously.</li>
+                <li>It is never shown to other people.</li>
+                <li>Groups under five are never shown.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="status" aria-labelledby="status-title">
+      <section class="section close" id="status" aria-labelledby="status-title">
         <div class="wrap">
-          <h2 id="status-title">Status</h2>
-          <p class="status-copy">
-            Early prototype, built by Prathyusha Vedula (former product manager at MiQ on the Lab campaign management platform). Live demo opening soon.
-          </p>
-          <div class="actions">
-            <button type="button" class="btn btn-primary" data-demo disabled>Demo opening soon</button>
+          <div class="close-panel" data-reveal>
+            <p class="section-label">Early prototype</p>
+            <h2 id="status-title">Try it on your own background.</h2>
+            <p class="founder">
+              Built by Prathyusha Vedula, former product manager at MiQ on the Lab campaign management platform.
+            </p>
+            <div class="actions">
+              <button type="button" class="btn btn-primary" data-demo data-label="Try the live demo" disabled>
+                Demo opening soon
+              </button>
+              <a class="btn btn-secondary" href="https://github.com/prasshaa/trace" target="_blank" rel="noopener noreferrer">
+                View the code<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="wrap">
-        <p>© 2026 Prathyusha Vedula. Trace is a prototype.</p>
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="wordmark" href="#top">
+            <svg class="mark" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <rect width="32" height="32" rx="8" fill="#4F46E5" />
+              <path d="M9 10.5h14M16 10.5V20" fill="none" stroke="#FAFAF9" stroke-width="2.2" stroke-linecap="round" />
+              <circle cx="22" cy="22" r="2.15" fill="#FAFAF9" />
+            </svg>
+            <span>Trace</span>
+          </a>
+          <p>© 2026 Prathyusha Vedula. Trace is a prototype.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#privacy">Privacy</a>
+          <button type="button" class="text-link" data-demo data-label="Live demo" disabled>Demo opening soon</button>
+          <a href="https://github.com/prasshaa/trace" target="_blank" rel="noopener noreferrer">
+            Code<span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </nav>
       </div>
     </footer>
 
