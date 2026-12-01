@@ -585,7 +585,7 @@ h1 em {
 
 .rc-rows li {
   display: grid;
-  grid-template-columns: 64px minmax(0, 1fr);
+  grid-template-columns: minmax(7.5rem, 9.25rem) minmax(0, 1fr);
   gap: 12px;
   align-items: baseline;
   padding: 12px 0;
@@ -594,12 +594,15 @@ h1 em {
   line-height: 1.45;
 }
 
+.rc-rows li span:last-child {
+  color: var(--muted-strong);
+}
+
 .tag {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--indigo);
+  letter-spacing: -0.011em;
+  color: var(--ink);
 }
 
 .rc-foot {
@@ -647,6 +650,7 @@ h2 {
   line-height: 1.2;
   letter-spacing: -0.03em;
   text-wrap: balance;
+  margin-bottom: 20px;
 }
 
 h3 {
@@ -719,10 +723,10 @@ h3 {
 .audience li {
   counter-increment: who;
   display: grid;
-  grid-template-columns: 64px minmax(9rem, 14rem) minmax(0, 1fr);
-  gap: 16px 24px;
+  grid-template-columns: 56px minmax(0, 40rem);
+  gap: 16px;
   align-items: baseline;
-  padding: 24px 0;
+  padding: 20px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -746,6 +750,75 @@ h3 {
   color: var(--muted-strong);
   font-size: 15px;
   line-height: 1.5;
+}
+
+.how-follow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+  gap: 48px;
+  align-items: start;
+  margin-top: 64px;
+}
+
+.how-note p {
+  max-width: 36rem;
+  color: var(--muted-strong);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.plan-stage {
+  margin: 0;
+}
+
+.plan-stage figcaption {
+  margin-top: 12px;
+  color: var(--muted-strong);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.plan-list {
+  list-style: none;
+  margin: 16px 0 4px;
+  padding: 0;
+}
+
+.plan-list li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.plan-list strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.011em;
+}
+
+.plan-list p {
+  margin-top: 2px;
+  color: var(--muted-strong);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.plan-n {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--indigo);
+  font-size: 12px;
+  font-weight: 600;
 }
 
 .steps {
@@ -874,11 +947,12 @@ h3 {
 }
 
 .privacy-card {
+  max-width: 640px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 16px;
   box-shadow: var(--shadow);
-  padding: 8px 8px 12px;
+  padding: 4px 8px 8px;
 }
 
 .privacy-block {
@@ -900,9 +974,11 @@ h3 {
   color: var(--muted);
 }
 
-.privacy-block ul {
+.privacy-block ul,
+ul.privacy-block {
   list-style: none;
-  padding: 0;
+  margin: 0;
+  padding: 8px 16px 12px;
 }
 
 .privacy-block li {
@@ -911,6 +987,10 @@ h3 {
   border-top: 1px solid var(--border);
   font-size: 15px;
   line-height: 1.5;
+}
+
+ul.privacy-block > li:first-child {
+  border-top: 0;
 }
 
 .privacy-block li::before {
@@ -1083,7 +1163,8 @@ h3 {
   .hero-grid,
   .hood,
   .privacy-layout,
-  .outcomes {
+  .outcomes,
+  .how-follow {
     grid-template-columns: 1fr;
   }
 
